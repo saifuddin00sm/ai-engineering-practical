@@ -26,10 +26,10 @@ Each topic follows a practical learning cycle:
 ### 01. Evaluation Methodology
 
 - [x] Language Modeling Metrics
-- [ ] Functional Correctness
-- [ ] Similarity Measurements
+- [x] Functional Correctness
+- [x] Similarity Measurements
 - [ ] Embeddings
-- [ ] AI as a Judge
+- [x] AI as a Judge
 
 ### 02. Sampling & Generation
 
