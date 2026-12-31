@@ -33,11 +33,11 @@ Each topic follows a practical learning cycle:
 
 ### 02. Sampling & Generation
 
-- [ ] Temperature
-- [ ] Greedy Sampling
-- [ ] Top-K Sampling
-- [ ] Top-P (Nucleus) Sampling
-- [ ] Other Sampling Strategies
+- [x] Temperature
+- [x] Greedy Sampling
+- [x] Top-K Sampling
+- [x] Top-P (Nucleus) Sampling
+- [x] Other Sampling Strategies
 
 ### 03. Dataset Engineering
 
