@@ -3,17 +3,17 @@
 ## Evaluation Methodology
 
 - [x] Language Modeling Metrics
-- [ ] Functional Correctness
-- [ ] Similarity Measurements
-- [ ] Embeddings
-- [ ] AI as a Judge
+- [x] Functional Correctness
+- [x] Similarity Measurements
+- [x] Embeddings
+- [x] AI as a Judge
 
 ## Sampling
 
-- [ ] Temperature
-- [ ] Top-K Sampling
-- [ ] Top-P Sampling
-- [ ] Greedy Decoding
+- [x] Temperature
+- [x] Top-K Sampling
+- [x] Top-P Sampling
+- [x] Greedy Decoding
 
 ## Dataset Engineering
 
