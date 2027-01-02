@@ -21,8 +21,8 @@ test_case -> `We are always happy to help our customers!`
 In this scenario, the judge was unsure about if the reply was doing something helpful or just being informative. 
 While I ran the test multiple times, it was so inconsistent that in 5 runs it says *help: no* 2 times, while 3 times *help: yes*.
 Then I went back and changed the check to:\
-check -> `Says the company is doing something, or has done some actions to help the customer instead of just showing willingness to help or being informative.`
-test_case -> `We are always happy to help our customers!`\
+check -> `Says the company is doing something, or has done some actions to help the customer instead of just showing willingness to help or being informative.`\
+test_case -> `We are always happy to help our customers!`
 
 after this change on check, I ran 10-15 times, and it was so consistent and accurate that it was 10/10 on agreement.
 
